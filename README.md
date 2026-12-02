@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7626b9&height=90&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3D2CFF&height=90&section=header"/>
 
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans&weight=600&size=25&duration=4000&pause=1050&color=8C67DB&center=true&width=600&lines=print+(%22Hello+World!%22);print+(%22Pode+me+chamar+só+de+Du!%22)+" alt="Typing SVG" /></a>
@@ -70,4 +70,4 @@ const goals = {
   <a href="https://www.instagram.com/du_sochodolak?igsh=MXN2ZDd1d3owbzkwdQ==" target="_blank"><img align="center" alt="Instagram" src="https://img.shields.io/badge/Instagram-ff69b4?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7626b9&height=80&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=3D2CFF&height=80&section=footer"/>
